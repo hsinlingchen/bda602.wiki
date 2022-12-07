@@ -30,6 +30,8 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - Removing variables that has p-value higher than 0.05 one by one 
 - Removing variables that has the lowest random forest importance score one by one
 - Only using differenced variables
+  - The model scores overall aren't performing as good, even with dropping variable one by one, still weren't giving me a good performance. The top score I got was about 50.9%.
+
 
 
 # Something seems a bit weird…
