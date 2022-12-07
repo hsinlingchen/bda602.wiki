@@ -40,5 +40,15 @@
 # Bin & Residual Plots
 
 # Model Scores
+## All Predictors
+
+## Top Ten Most Important on RF VarImp List
+
+## Removed high correlated variables, cutoff at 0.9
+
+
 
 # Conclusion 
+
+## Presentation Slides [12/06/2022 Version]
+### https://docs.google.com/presentation/d/1BMXE86QfzmGlY3yP_M3U4AepqfarOnmFoMZk_z64JVI/edit?usp=sharing 
