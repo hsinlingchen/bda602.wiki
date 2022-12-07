@@ -1,7 +1,7 @@
 # BACKGROUND
-### * Finding the best combination of predictors that provide the best model performance.
-### * I came across the temperature data from the boxscore table, that gave me the idea of looking into whether the temperature affects whether home team wins or away team.
-### * There's also home_errors and away_errors variables that I want to see if they affect the result at all.
+### - Finding the best combination of predictors that provide the best model performance.
+### - I came across the temperature data from the boxscore table, that gave me the idea of looking into whether the temperature affects whether home team wins or away team.
+### - There's also home_errors and away_errors variables that I want to see if they affect the result at all.
 
 # Predictors selected from tables:
 ## boxscore
