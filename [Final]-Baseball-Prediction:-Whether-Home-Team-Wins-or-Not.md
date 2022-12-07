@@ -29,6 +29,8 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - Removing some variables that are highly correlated with each other, for example 'Hits' and 'BA', which is calculated by (Hits / atBat)
 - Removing variables that has p-value higher than 0.05 one by one 
 - Removing variables that has the lowest random forest importance score one by one
+- Only using differenced variables
+
 
 # Something seems a bit weird…
 - Game 175986 has the temperature record of 7882 degrees…
