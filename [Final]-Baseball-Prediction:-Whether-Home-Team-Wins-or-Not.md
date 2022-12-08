@@ -58,7 +58,7 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - All Predictors
   - The best score was **51.25%** with **Decision Tree Classifier**.
 - Top Ten Most Important on RF VarImp List
-  - The best score was **50.7%** with **Random Forest Classifier**.
+  - The best score was **51.42%** with **Decision Tree Classifier**.
 - Removing some variables that are highly correlated with each other, for example 'Hits' and 'BA', which is calculated by (Hits / atBat), cutoff at 0.9.
   - The best score was **51.64%** with **Quadratic Discriminant Analysis**. 
   - Predictors removed: 'r_home_H', 'r_home_HR', 'r_home_BB', 'r_home_K', 'r_away_H', 'r_away_HR', 'r_away_BB', 'r_away_K', 'r_diff_H', 'r_diff_HR', 'r_diff_BB', 'r_diff_K',
