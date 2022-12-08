@@ -27,12 +27,7 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - "WP": Winning Percentage with rolling 100 day applied 
   - Reference: https://www.mlb.com/glossary/standard-stats/winning-percentage
 
-# Reduced variables for model building 
-### Methods:
-- Removing some variables that are highly correlated with each other, for example 'Hits' and 'BA', which is calculated by (Hits / atBat)
-- Removing variables that has p-value higher than 0.05 one by one 
-- Removing variables that has the lowest random forest importance score one by one
-- Only using differenced variables
+# Model Building
 ### Models:
 - Random Forest Classifier
 - Logistic Regression
@@ -70,6 +65,9 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
   - The predictors included are "r_home_runs", "home_WP", "away_WP", "r_diff_BA", "r_diff_runs".
 - Only using differenced variables.
   - The model scores overall aren't performing as good, even with dropping variable one by one, still weren't giving me a good performance. The top score I got was about **50.6%** with **Decision Tree Classifier**.
+- Using predictors that have the highest weighed difference with mean of response, cut off at 0.000045
+  - The best scores is **51.07%** with **Quadratic Discriminant Analysis**.
+  - The predictors are "r_home_Flyout", "home_WP", "r_away_FE", "away_WP", and "r_diff_runs".
 
 # Conclusion 
 
