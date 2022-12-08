@@ -13,7 +13,7 @@ game_id, local_date
 game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, Walk, Strikeout, Triple Play, Flyout, Grounded_Into_DP, Fan_interference, Field_Errors
 
 # Full variable list 
-## Number of variables: 52
+## Number of variables: 54
 ### Rolling 100 day concept applied
 ### [Home Team]
 "r_home_PA", "r_home_BA", "r_home_H", "r_home_HR", "r_home_HR9", "r_home_BB", "r_home_BB9", "r_home_K", "r_home_K9", "r_home_KBB", "r_home_TP", "r_home_Flyout", "r_home_GIDP", "r_home_FI", "r_home_FE", "r_home_runs", "r_home_errors", "home_WP"
