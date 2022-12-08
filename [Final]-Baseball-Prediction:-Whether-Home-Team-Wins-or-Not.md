@@ -66,7 +66,8 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
   - The best score was **52.2%** with **Quadratic Discriminant Analysis**.
   - More predictors removed on top of the previous step: 'r_away_runs', ' r_home_BA', 'r_home_KBB', 'r_diff_K9', 'r_diff_K'
 - Removing variables that has the lowest random forest importance score one by one.
-  -
+  - The best score was **52.598%** with **Random Forest Classifier**.
+  - The predictors included are "r_home_runs", "home_WP", "away_WP", "r_diff_BA", "r_diff_runs".
 - Only using differenced variables.
   - The model scores overall aren't performing as good, even with dropping variable one by one, still weren't giving me a good performance. The top score I got was about **50.6%** with **Decision Tree Classifier**.
 
