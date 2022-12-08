@@ -6,7 +6,7 @@
 
 # Predictors selected from tables:
 ### boxscore
-game_id, temp, away_runs, away_errors, home_runs, home_errors
+game_id, temp, away_runs, away_errors, home_runs, home_errors, 'winner_home_or_away'
 ### game
 game_id, local_date
 ### team_pitching_counts
