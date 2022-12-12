@@ -6,21 +6,21 @@
 
 # Predictors selected from tables:
 ### boxscore
-game_id, temp, away_runs, away_errors, home_runs, home_errors, 'winner_home_or_away'
+game_id, temp, winner_home_or_away
 ### game
 game_id, local_date
 ### team_pitching_counts
-game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, Walk, Strikeout, Triple Play, Flyout, Grounded_Into_DP, Fan_interference, Field_Errors
+game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, Walk, Strikeout, Triple Play, Flyout, Grounded_Into_DP, Fan_interference, Field_Errors, win, Double_Play, Sac_Fly
 
 # Full variable list 
 ## Number of variables: 54
-### Rolling 100 day concept applied
+### Rolling day concept applied
 ### [Home Team]
-"r_home_PA", "r_home_BA", "r_home_H", "r_home_HR", "r_home_HR9", "r_home_BB", "r_home_BB9", "r_home_K", "r_home_K9", "r_home_KBB", "r_home_TP", "r_home_Flyout", "r_home_GIDP", "r_home_FI", "r_home_FE", "r_home_runs", "r_home_errors", "home_WP"
+"r_home_PA", "r_home_BA", "r_home_H", "r_home_HR", "r_home_HR9", "r_home_BB", "r_home_BB9", "r_home_K", "r_home_K9", "r_home_KBB", "r_home_TP", "r_home_Flyout", "r_home_GIDP", "r_home_FI", "r_home_FE", "r_home_SF", "r_home_DB", "home_WP"
 ### [Away Team]
-"r_away_PA", "r_away_BA", "r_away_H", "r_away_HR", "r_away_HR9", "r_away_BB", "r_away_BB9", "r_away_K", "r_away_K9", "r_away_KBB", "r_away_TP", "r_away_Flyout", "r_away_GIDP", "r_away_FI", "r_away_FE", "r_away_runs", "r_away_errors", "away_WP"
+"r_away_PA", "r_away_BA", "r_away_H", "r_away_HR", "r_away_HR9", "r_away_BB", "r_away_BB9", "r_away_K", "r_away_K9", "r_away_KBB", "r_away_TP", "r_away_Flyout", "r_away_GIDP", "r_away_FI", "r_away_FE", "r_away_SF", "r_away_DB", "away_WP"
 ### [Difference]
-"r_diff_PA", "r_diff_BA", "r_diff_H", "r_diff_HR", "r_diff_HR9", "r_diff_BB", "r_diff_BB9", "r_diff_K", "r_diff_K9", "r_diff_KBB", "r_diff_TP", "r_diff_Flyout", "r_diff_GIDP", "r_diff_FI", "r_diff_FE", "r_diff_runs", "r_diff_errors"
+"r_diff_PA", "r_diff_BA", "r_diff_H", "r_diff_HR", "r_diff_HR9", "r_diff_BB", "r_diff_BB9", "r_diff_K", "r_diff_K9", "r_diff_KBB", "r_diff_TP", "r_diff_Flyout", "r_diff_GIDP", "r_diff_FI", "r_diff_FE", "r_diff_SF", "r_diff_DB"
 ### [Other]
 "temp"
 
