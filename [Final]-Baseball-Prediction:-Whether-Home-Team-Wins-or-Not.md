@@ -78,8 +78,8 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
   - The best scores is **51.07%** with **Quadratic Discriminant Analysis**.
   - The predictors are "r_home_Flyout", "home_WP", "r_away_FE", "away_WP", and "r_diff_runs".
 - Adding the variable pairs that have the highest weighted difference with mean of response
-  - The best score is **51.83%** with **K Neighbors Classifier**.
-  - Predictors: 'r_home_WP', 'r_away_KBB', 'r_home_Flyout', 'r_away_WP', 'r_diff_WP'
+  - The best score is **51.91%** with **Random Forest Classifier**.
+  - Predictors: 'r_home_WP', 'r_away_KBB', 'r_home_Flyout', 'r_away_WP', 'r_diff_WP', 'r_away_H', 'r_diff_H','r_diff_K', 'r_diff_K9'
 - Feature Selection with RFE
   
 
