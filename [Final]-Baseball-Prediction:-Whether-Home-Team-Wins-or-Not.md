@@ -54,6 +54,9 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - 'r_home_WP' example
 ![](https://github.com/hsinlingchen/bda602/blob/3c3880f476fb7490aabdf02741fcf6a9093cd675/src/fig/Screen%20Shot%202022-12-12%20at%2011.27.49%20PM.png)
 # Bin & Residual Plots
+- Pair: r_home_WP and r_away_KBB
+![](https://github.com/hsinlingchen/bda602/blob/ad5757d70d7a8e2081844b35b3f33af76f885627/src/fig/Screen%20Shot%202022-12-12%20at%2011.38.05%20PM.png)
+![](https://github.com/hsinlingchen/bda602/blob/ad5757d70d7a8e2081844b35b3f33af76f885627/src/fig/Screen%20Shot%202022-12-12%20at%2011.38.17%20PM.png)
 
 # Model Scores
 - All Predictors
