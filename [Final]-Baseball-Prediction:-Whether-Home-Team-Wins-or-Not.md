@@ -1,8 +1,8 @@
 # BACKGROUND
+- [Disclaimer] I had tried as many different combination of predictors as I could, but the model score still has lots of room to improve.
 - Finding the best combination of predictors that provide the best model performance.
 - I came across the temperature data from the boxscore table, that gave me the idea of looking into whether the temperature affects whether home team wins or away team.
   - Article about how weather affects baseball games: https://www.foxweather.com/lifestyle/weather-baseball-mlb-opening-day
-- There's also home_errors and away_errors variables that I want to see if they affect the result at all.
 
 # Predictors selected from tables:
 ### boxscore
@@ -13,40 +13,46 @@ game_id, local_date
 game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, Walk, Strikeout, Triple Play, Flyout, Grounded_Into_DP, Fan_interference, Field_Errors, win, Double_Play, Sac_Fly
 
 # Full variable list 
-## Number of variables: 54
-### Rolling day concept applied
+## Number of variables: 55
+### Rolling day concept applied, with testing done on 14, 30, 60, 75, 90, 100 days, and 60 day seems to be performing better. 
 ### [Home Team]
 "r_home_PA", "r_home_BA", "r_home_H", "r_home_HR", "r_home_HR9", "r_home_BB", "r_home_BB9", "r_home_K", "r_home_K9", "r_home_KBB", "r_home_TP", "r_home_Flyout", "r_home_GIDP", "r_home_FI", "r_home_FE", "r_home_SF", "r_home_DB", "home_WP"
 ### [Away Team]
 "r_away_PA", "r_away_BA", "r_away_H", "r_away_HR", "r_away_HR9", "r_away_BB", "r_away_BB9", "r_away_K", "r_away_K9", "r_away_KBB", "r_away_TP", "r_away_Flyout", "r_away_GIDP", "r_away_FI", "r_away_FE", "r_away_SF", "r_away_DB", "away_WP"
 ### [Difference]
-"r_diff_PA", "r_diff_BA", "r_diff_H", "r_diff_HR", "r_diff_HR9", "r_diff_BB", "r_diff_BB9", "r_diff_K", "r_diff_K9", "r_diff_KBB", "r_diff_TP", "r_diff_Flyout", "r_diff_GIDP", "r_diff_FI", "r_diff_FE", "r_diff_SF", "r_diff_DB"
+"r_diff_PA", "r_diff_BA", "r_diff_H", "r_diff_HR", "r_diff_HR9", "r_diff_BB", "r_diff_BB9", "r_diff_K", "r_diff_K9", "r_diff_KBB", "r_diff_TP", "r_diff_Flyout", "r_diff_GIDP", "r_diff_FI", "r_diff_FE", "r_diff_SF", "r_diff_DB", "r_diff_WP"
 ### [Other]
 "temp"
 
+# Data: 
+- Something seems a bit weird… Game 175986 has the temperature record of 7882 degrees…
+- Since there's only one game that has this impossibly high temperature, I removed the game before further analysis.
 - "WP": Winning Percentage with rolling 100 day applied 
   - Reference: https://www.mlb.com/glossary/standard-stats/winning-percentage
+- On December 7th 2022, I realized that my rolling way in sql file was not correctly done, so I updated my code and re-started all the testing and modeling building for the new data. 
 
 # Model Building
 ### Models:
 - Random Forest Classifier
 - Logistic Regression
+- Gaussian Naive Bayes
+- Gradient Boosting Classifier'
 - K Neighbors Classifier
-- Quadratic Discriminant Analysis
 - SVC
-
-# Something seems a bit weird…
-- Game 175986 has the temperature record of 7882 degrees…
-- Since there's only one game that has this impossibly high temperature, I removed the game before further analysis.
+- Quadratic Discriminant Analysis
 
 # Correlation Plot
-
+![](https://github.com/hsinlingchen/bda602/blob/3c3880f476fb7490aabdf02741fcf6a9093cd675/src/fig/Screen%20Shot%202022-12-12%20at%2011.17.03%20PM.png)
 # Logistic Regression Plot
-
+- 'r_home_WP' example
+![](https://github.com/hsinlingchen/bda602/blob/3c3880f476fb7490aabdf02741fcf6a9093cd675/src/fig/Screen%20Shot%202022-12-12%20at%2011.27.34%20PM.png)
 # Distribution & Violin Plots
-
+- 'r_home_WP' example
+![](https://github.com/hsinlingchen/bda602/blob/3c3880f476fb7490aabdf02741fcf6a9093cd675/src/fig/Screen%20Shot%202022-12-12%20at%2011.27.15%20PM.png)
+![](https://github.com/hsinlingchen/bda602/blob/3c3880f476fb7490aabdf02741fcf6a9093cd675/src/fig/Screen%20Shot%202022-12-12%20at%2011.27.25%20PM.png)
 # Difference with Mean of Response
-
+- 'r_home_WP' example
+![](https://github.com/hsinlingchen/bda602/blob/3c3880f476fb7490aabdf02741fcf6a9093cd675/src/fig/Screen%20Shot%202022-12-12%20at%2011.27.49%20PM.png)
 # Bin & Residual Plots
 
 # Model Scores
@@ -70,6 +76,17 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
   - The predictors are "r_home_Flyout", "home_WP", "r_away_FE", "away_WP", and "r_diff_runs".
 
 # Conclusion 
+- The temperature variable doesn't seem to affect much on who will be winning the game on the game day. 
+- The best score I could get is     ; however, I would like to explore more on better feature selection method or more and better variables available, and hopefully I can get a better model score in the future. 
 
 # Presentation Slides [12/06/2022 Version]
 https://docs.google.com/presentation/d/1BMXE86QfzmGlY3yP_M3U4AepqfarOnmFoMZk_z64JVI/edit?usp=sharing 
+
+# References
+- https://stackoverflow.com/questions/24458163/what-are-the-parameters-for-sklearns-score-function
+- https://stackoverflow.com/questions/43838052/how-to-get-a-non-shuffled-train-test-split-in-sklearn
+- https://regenerativetoday.com/four-popular-feature-selection-methods-for-efficient-machine-learning-in-python/
+- https://stackoverflow.com/questions/45346550/valueerror-unknown-label-type-unknown
+- https://stackoverflow.com/questions/47942417/valueerror-unknown-label-type-continuous-when-applying-random-forrest
+- https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binned_statistic.html
+- https://stackoverflow.com/questions/51828828/given-the-scipy-stats-binned-statistic-function-how-to-work-with-diferent-si
