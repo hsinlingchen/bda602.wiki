@@ -24,7 +24,7 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 ### [Other]
 "temp"
 
-# Data: 
+# Data
 - Something seems a bit weird… Game 175986 has the temperature record of 7882 degrees…
 - Since there's only one game that has this impossibly high temperature, I removed the game before further analysis.
 - "WP": Winning Percentage with rolling 100 day applied 
