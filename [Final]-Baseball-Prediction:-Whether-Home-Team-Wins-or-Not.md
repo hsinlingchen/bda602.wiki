@@ -77,6 +77,8 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - Using predictors that have the highest weighed difference with mean of response, cut off at 0.000045
   - The best scores is **51.07%** with **Quadratic Discriminant Analysis**.
   - The predictors are "r_home_Flyout", "home_WP", "r_away_FE", "away_WP", and "r_diff_runs".
+- Feature Selection with RFE
+  
 
 # Conclusion 
 - The temperature variable doesn't seem to affect much on who will be winning the game on the game day. 
@@ -93,3 +95,4 @@ https://docs.google.com/presentation/d/1BMXE86QfzmGlY3yP_M3U4AepqfarOnmFoMZk_z64
 - https://stackoverflow.com/questions/47942417/valueerror-unknown-label-type-continuous-when-applying-random-forrest
 - https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binned_statistic.html
 - https://stackoverflow.com/questions/51828828/given-the-scipy-stats-binned-statistic-function-how-to-work-with-diferent-si
+- https://www.naukri.com/learning/articles/feature-selection-in-machine-learning-python-code/
