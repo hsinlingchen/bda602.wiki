@@ -13,8 +13,8 @@ game_id, local_date
 game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, Walk, Strikeout, Triple Play, Flyout, Grounded_Into_DP, Fan_interference, Field_Errors, win, Double_Play, Sac_Fly
 
 # Full variable list 
-## Number of variables: 55
-### Rolling day concept applied, with testing done on 14, 30, 60, 75, 90, 100 days, and 60 day seems to be performing better. 
+- Number of variables: 55
+- Rolling day concept applied, with testing done on 14, 30, 60, 75, 90, 100 days, and 60 day seems to be performing better. 
 ### [Home Team]
 "r_home_PA", "r_home_BA", "r_home_H", "r_home_HR", "r_home_HR9", "r_home_BB", "r_home_BB9", "r_home_K", "r_home_K9", "r_home_KBB", "r_home_TP", "r_home_Flyout", "r_home_GIDP", "r_home_FI", "r_home_FE", "r_home_SF", "r_home_DB", "home_WP"
 ### [Away Team]
