@@ -35,8 +35,9 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 ### Models:
 - Random Forest Classifier
 - Logistic Regression
+- Decision Tree Classifier
 - Gaussian Naive Bayes
-- Gradient Boosting Classifier'
+- Gradient Boosting Classifier
 - K Neighbors Classifier
 - SVC
 - Quadratic Discriminant Analysis
@@ -60,12 +61,13 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 
 # Model Scores
 - All Predictors
-  - The best score was **51.25%** with **Decision Tree Classifier**.
+  - The best score was **51.19%** with **K Neighbors Classifier**.
 - Top Ten Most Important on RF VarImp List
-  - The best score was **51.42%** with **Decision Tree Classifier**.
+  - The best score was **51.02%** with **Decision Tree Classifier**.
+  - Predictors: "r_diff_WP", "r_home_WP", "r_diff_DP", "r_away_KBB", "r_diff_PA", "r_diff_KBB", "r_diff_SF", "r_away_DP", "r_diff_BA", "r_diff_K9" 
 - Removing some variables that are highly correlated with each other, for example 'Hits' and 'BA', which is calculated by (Hits / atBat), cutoff at 0.9.
-  - The best score was **51.64%** with **Quadratic Discriminant Analysis**. 
-  - Predictors removed: 'r_home_H', 'r_home_HR', 'r_home_BB', 'r_home_K', 'r_away_H', 'r_away_HR', 'r_away_BB', 'r_away_K', 'r_diff_H', 'r_diff_HR', 'r_diff_BB', 'r_diff_K',
+  - The best score was **51.27%** with **Gradient Boosting Classifier**. 
+  - Predictors removed: 'r_home_H', 'r_home_HR', 'r_home_BB', 'r_home_K', 'r_away_H', 'r_away_HR', 'r_away_BB', 'r_away_K', 'r_away_Flyout', 'r_diff_H', 'r_diff_HR', 'r_diff_BB', 'r_diff_K',
 - Removing variables that has p-value higher than 0.05 one by one.
   - The best score was **52.2%** with **Quadratic Discriminant Analysis**.
   - More predictors removed on top of the previous step: 'r_away_runs', ' r_home_BA', 'r_home_KBB', 'r_diff_K9', 'r_diff_K'
