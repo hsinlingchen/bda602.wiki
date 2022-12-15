@@ -59,7 +59,8 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 ![](https://github.com/hsinlingchen/bda602/blob/ad5757d70d7a8e2081844b35b3f33af76f885627/src/fig/Screen%20Shot%202022-12-12%20at%2011.38.05%20PM.png)
 ![](https://github.com/hsinlingchen/bda602/blob/ad5757d70d7a8e2081844b35b3f33af76f885627/src/fig/Screen%20Shot%202022-12-12%20at%2011.38.17%20PM.png)
 
-# Model Scores
+# Model Building
+### I tested 80/20 and 70/30 train/test split, 70/30 provided higher accuracy score; therefore, the model building part is using 70/30 split.
 - All Predictors
   - The best score was **51.19%** with **K Neighbors Classifier**.
 - Top Ten Most Important on RF VarImp List
