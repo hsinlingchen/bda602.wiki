@@ -69,14 +69,14 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
   - The best score was **51.27%** with **Gradient Boosting Classifier**. 
   - Predictors removed: 'r_home_H', 'r_home_HR', 'r_home_BB', 'r_home_K', 'r_away_H', 'r_away_HR', 'r_away_BB', 'r_away_K', 'r_away_Flyout', 'r_diff_H', 'r_diff_HR', 'r_diff_BB', 'r_diff_K',
 - Removing variables that has p-value higher than 0.05 one by one.
-  - The best score was **52.2%** with **Quadratic Discriminant Analysis**.
-  - More predictors removed on top of the previous step: 'r_away_runs', ' r_home_BA', 'r_home_KBB', 'r_diff_K9', 'r_diff_K'
+  - The best score was **** with ****.
+  - More predictors removed on top of the previous step: 
 - Removing all variables that have 0 variable importance rate.
   - The best score was **51.04%** with **Gradient Boosting Classifier**.
   - The predictors that were dropped were r_away_PA, r_away_TP, r_home_HR9, r_home_BB, r_home_K9, r_home_BB9, r_diff_TP, r_home_K, r_home_DP, r_home_FI, and r_diff_BB.
 - Removing variables that have the lowest random forest importance score one by one.
-  - The best score was **52.598%** with **Random Forest Classifier**.
-  - The predictors included are "r_home_runs", "home_WP", "away_WP", "r_diff_BA", "r_diff_runs".
+  - The best score was **%** with **Random Forest Classifier**.
+  - The predictors included are 
 - Only using differenced variables.
   - The model scores overall aren't performing as good, even with dropping variable one by one, still weren't giving me a good performance. The top score I got was about **50.6%** with **Decision Tree Classifier**.
   - Dropping one variable at once with the lowest p-value, the best score is **51.57%** with **Quadratic Discriminant Analysis**, including "r_diff_BA", "r_diff_H", "r_diff_K", "r_diff_K9", "r_diff_KBB", and "r_diff_WP".
