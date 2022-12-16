@@ -75,7 +75,7 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
   - Predictors removed: 'r_home_H', 'r_home_HR', 'r_home_BB', 'r_home_K', 'r_away_H', 'r_away_HR', 'r_away_BB', 'r_away_K', 'r_away_Flyout', 'r_diff_H', 'r_diff_HR', 'r_diff_BB', 'r_diff_K',
 - Removing variables that has p-value higher than 0.05 one by one.
   - The best score was **52.72%** with **K Neighbors Classifier**.
-  - More predictors **removed** on top of the previous step: 'r_away_TP', 'r_home_FI', 'r_away_FE', 'r_home_HR9', 'r_home_HR', 'r_diff_FI', 'r_diff_DP'.
+  - The predictors **removed** are 'r_away_TP', 'r_home_FI', 'r_away_FE', 'r_home_HR9', 'r_home_HR', 'r_diff_FI', 'r_diff_DP'.
 - Removing all variables that have 0 variable importance rate.
   - The best score was **51.04%** with **Gradient Boosting Classifier**.
   - The predictors that were dropped were r_away_PA, r_away_TP, r_home_HR9, r_home_BB, r_home_K9, r_home_BB9, r_diff_TP, r_home_K, r_home_DP, r_home_FI, and r_diff_BB.
