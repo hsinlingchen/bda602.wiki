@@ -91,11 +91,11 @@ game_id, local_date, team_id, plateApperance, (Hit/atBat) AS BA, Hit, Home_Run, 
 - Adding the variable pairs that have the highest weighted difference with mean of response
   - The best score is **51.91%** with **Random Forest Classifier**.
   - Predictors: 'r_home_WP', 'r_away_KBB', 'r_home_Flyout', 'r_away_WP', 'r_diff_WP', 'r_away_H', 'r_diff_H','r_diff_K', 'r_diff_K9'
-- Others: I've tried running model selection with RFE, but it was not providing good enough results for comparison. I've decided to remove this step from my code completely.
+- Others: I've tried running model selection with RFE, but it was not providing good enough results for comparison. I've decided to remove this step from my code completely. 
 
 # Conclusion 
 - Unfortunately, the temperature variable doesn't seem to affect much on whether the home team will be winning the game on the game day. 
-- The best score I could get is     ; however, I would like to explore more on better feature selection method or more and better variables available, and hopefully I can get a better model score in the future. 
+- The best score I could get is 52.72% after trying as many different combination of variables as I could, with the highly correlated variables removed first, and not removing anything and directly dropping variables from the full list, for example. However, I would like to explore more on better feature selection method or more and better variables available, and hopefully I can get a better model score in the future. 
 
 # Presentation Slides [12/06/2022 Version]
 https://docs.google.com/presentation/d/1BMXE86QfzmGlY3yP_M3U4AepqfarOnmFoMZk_z64JVI/edit?usp=sharing 
